@@ -256,7 +256,7 @@ export default function IFLFinanceFinalReport() {
 
         // Render this table to canvas using html2canvas
         let tableCanvas = await html2canvas(tableEl, {
-          scale: 2.5,
+          scale: 1.5,
           useCORS: true,
           allowTaint: false,
           backgroundColor: '#ffffff',
@@ -299,7 +299,7 @@ export default function IFLFinanceFinalReport() {
         if (tableHeightMm <= contentHeightMm) {
           // ---- Table fits on one page ----
           if (pageIndex > 0) pdf.addPage()
-          const imgData = tableCanvas.toDataURL('image/jpeg', 0.92)
+          const imgData = tableCanvas.toDataURL('image/jpeg', 0.75)
           pdf.addImage(imgData, 'JPEG', margin, margin, contentWidthMm, tableHeightMm, undefined, 'FAST')
           pageIndex++
         } else {

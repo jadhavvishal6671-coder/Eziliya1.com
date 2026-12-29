@@ -218,7 +218,7 @@ export default function SMFGIndiaCreditFinalReport() {
           img.dataset.nh = img.naturalHeight
         })
         let tableCanvas = await html2canvas(tableEl, {
-          scale: 2.5,
+          scale: 1.5,
           useCORS: true,
           allowTaint: false,
           backgroundColor: '#ffffff',
@@ -270,7 +270,7 @@ export default function SMFGIndiaCreditFinalReport() {
             sliceCtx.fillRect(0, 0, sliceCanvas.width, slicePx)
             sliceCtx.drawImage(tableCanvas, 0, renderedPx, tableCanvas.width, slicePx, 0, 0, tableCanvas.width, slicePx)
             if (pageIndex > 0) pdf.addPage()
-            pdf.addImage(sliceCanvas.toDataURL('image/jpeg', 0.92), 'JPEG', margin, margin, contentWidthMm, slicePx / pxPerMm, undefined, 'FAST')
+            pdf.addImage(sliceCanvas.toDataURL('image/jpeg', 0.75), 'JPEG', margin, margin, contentWidthMm, slicePx / pxPerMm, undefined, 'FAST')
             renderedPx += slicePx
             pageIndex++
           }
@@ -639,7 +639,7 @@ export default function SMFGIndiaCreditFinalReport() {
                       <div style={{ fontWeight: '600', color: '#1a1a2e', fontSize: '15px' }}>ENGG. PANKAJ SUDAM BAGUL B.E. CIVIL</div>
                       <div>REG.NO. NSK/CCT/34AB/PSB/337/42/CT-|/2020-2021</div>
                       <div>Email: SHRIKRISHNACONSULTANCY210@GMAIL.COM</div>
-                      <div>MB.NO. 7276113770</div>
+                      <div>MB.NO. 9730566537 / 7276113770</div>
                     </div>
                   </div>
                 </div>

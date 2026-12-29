@@ -237,7 +237,7 @@ export default function PeopleHomefinanceReport() {
           img.dataset.nh = img.naturalHeight
         })
         let tableCanvas = await html2canvas(tableEl, {
-          scale: 2.5, useCORS: true, allowTaint: false, backgroundColor: '#ffffff', logging: false,
+          scale: 1.5, useCORS: true, allowTaint: false, backgroundColor: '#ffffff', logging: false,
           scrollX: 0, scrollY: -window.scrollY, windowWidth: tableEl.scrollWidth, windowHeight: tableEl.scrollHeight,
           width: tableEl.scrollWidth, height: tableEl.scrollHeight, imageTimeout: 15000, removeContainer: true, foreignObjectRendering: false,
           onclone: (clonedDoc, clonedEl) => { clonedEl.style.margin = '0'; clonedEl.style.padding = '0'; prepareTableClone(clonedEl, clonedDoc) },
@@ -275,7 +275,7 @@ export default function PeopleHomefinanceReport() {
             sliceCtx.fillStyle = '#ffffff'; sliceCtx.fillRect(0, 0, sliceCanvas.width, slicePx)
             sliceCtx.drawImage(tableCanvas, 0, renderedPx, tableCanvas.width, slicePx, 0, 0, tableCanvas.width, slicePx)
             if (pageIndex > 0) pdf.addPage()
-            pdf.addImage(sliceCanvas.toDataURL('image/jpeg', 0.92), 'JPEG', margin, margin, contentWidthMm, slicePx / pxPerMm, undefined, 'FAST')
+            pdf.addImage(sliceCanvas.toDataURL('image/jpeg', 0.75), 'JPEG', margin, margin, contentWidthMm, slicePx / pxPerMm, undefined, 'FAST')
             renderedPx += slicePx; pageIndex++
           }
         }

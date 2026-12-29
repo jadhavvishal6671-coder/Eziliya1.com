@@ -275,7 +275,7 @@ export default function LandTFinanceFinalReport() {
 
         // Render this table to canvas using html2canvas
         const tableCanvas = await html2canvas(tableEl, {
-          scale: 2.5,
+          scale: 1.5,
           useCORS: true,
           allowTaint: false,
           backgroundColor: '#ffffff',
@@ -306,7 +306,7 @@ export default function LandTFinanceFinalReport() {
         if (tableHeightMm <= contentHeightMm * 1.08) {
           // ---- Table fits on one page (shrink slightly if it overflows by a small amount, to avoid a near-empty extra page) ----
           if (pageIndex > 0) pdf.addPage()
-          const imgData = tableCanvas.toDataURL('image/jpeg', 0.92)
+          const imgData = tableCanvas.toDataURL('image/jpeg', 0.75)
           const fit = Math.min(1, contentHeightMm / tableHeightMm)
           const drawW = contentWidthMm * fit
           const drawH = tableHeightMm * fit
@@ -329,7 +329,7 @@ export default function LandTFinanceFinalReport() {
             sliceCtx.fillStyle = '#ffffff'
             sliceCtx.fillRect(0, 0, sliceCanvas.width, slicePx)
             sliceCtx.drawImage(tableCanvas, 0, renderedPx, tableCanvas.width, slicePx, 0, 0, tableCanvas.width, slicePx)
-            const imgData = sliceCanvas.toDataURL('image/jpeg', 0.92)
+            const imgData = sliceCanvas.toDataURL('image/jpeg', 0.75)
             const sliceHeightMm = slicePx / pxPerMm
             if (pageIndex > 0) pdf.addPage()
             pdf.addImage(imgData, 'JPEG', margin, margin, contentWidthMm, sliceHeightMm, undefined, 'FAST')
@@ -705,7 +705,7 @@ export default function LandTFinanceFinalReport() {
                       <div className={styles.captionDetailsBold}>ENGG. PANKAJ SUDAM BAGUL B.E. CIVIL</div>
                       <div>REG.NO. NSK/CCT/34AB/PSB/337/42/CT-|/2020-2021</div>
                       <div>Email: SHRIKRISHNACONSULTANCY210@GMAIL.COM</div>
-                      <div>MB.NO. 7276113770</div>
+                      <div>MB.NO. 9730566537 / 7276113770</div>
                     </div>
                   </div>
                 </div>

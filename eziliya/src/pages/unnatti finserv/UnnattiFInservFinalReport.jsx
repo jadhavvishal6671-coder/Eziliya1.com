@@ -230,7 +230,7 @@ export default function UnnattiFInservFinalReport() {
           img.dataset.nh = img.naturalHeight
         })
         const tableCanvas = await html2canvas(tableEl, {
-          scale: 2.5, useCORS: true, allowTaint: false, backgroundColor: '#ffffff', logging: false,
+          scale: 1.5, useCORS: true, allowTaint: false, backgroundColor: '#ffffff', logging: false,
           scrollX: 0, scrollY: -window.scrollY, windowWidth: tableEl.scrollWidth, windowHeight: tableEl.scrollHeight,
           width: tableEl.scrollWidth, height: tableEl.scrollHeight, imageTimeout: 15000, removeContainer: true, foreignObjectRendering: false,
           onclone: (clonedDoc, clonedEl) => { clonedEl.style.margin = '0'; clonedEl.style.padding = '0'; prepareTableClone(clonedEl, clonedDoc) },

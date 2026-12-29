@@ -245,7 +245,7 @@ export default function LandTFinanceFinalReport() {
           img.dataset.nh = img.naturalHeight
         })
         let tableCanvas = await html2canvas(tableEl, {
-          scale: 2.5,
+          scale: 1.5,
           useCORS: true,
           allowTaint: false,
           backgroundColor: '#ffffff',
@@ -282,7 +282,7 @@ export default function LandTFinanceFinalReport() {
         const tableHeightMm = tableCanvas.height / pxPerMm
         if (tableHeightMm <= contentHeightMm) {
           if (pageIndex > 0) pdf.addPage()
-          pdf.addImage(tableCanvas.toDataURL('image/jpeg', 0.92), 'JPEG', margin, margin, contentWidthMm, tableHeightMm, undefined, 'FAST')
+          pdf.addImage(tableCanvas.toDataURL('image/jpeg', 0.75), 'JPEG', margin, margin, contentWidthMm, tableHeightMm, undefined, 'FAST')
           pageIndex++
         } else {
           const pageSlicePx = Math.floor(contentHeightMm * pxPerMm)

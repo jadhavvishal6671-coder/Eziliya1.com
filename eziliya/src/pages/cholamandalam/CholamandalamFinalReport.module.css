@@ -1,0 +1,714 @@
+/* Cholamandalam Final Report Styles */
+
+/* Remove all underlines globally */
+* {
+  text-decoration: none !important ;
+}
+
+a, a:hover, a:visited, a:active {
+  text-decoration: none !important;
+  color: inherit;
+}
+
+/* Paragraph styles - ensure black color */
+p {
+  color: #000000 !important;
+  font-family: Arial, sans-serif;
+  font-size: 20px;
+}
+
+.container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 20px;
+  background-color: #ffffff;
+  font-family: Arial, sans-serif;
+  border: 2px solid #000000;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Table Styles */
+table {
+  width: 100%;
+  margin-bottom: 20px;
+  border-collapse: collapse;
+  page-break-inside: auto !important;
+  table-layout: fixed;
+}
+
+/* Caption Styles - Prevent page breaks */
+caption {
+  page-break-inside: avoid !important;
+  break-inside: avoid !important;
+  page-break-after: avoid !important;
+  break-after: avoid !important;
+  display: table-caption !important;
+  caption-side: top !important;
+}
+
+/* Ensure caption content doesn't break */
+caption > div {
+  page-break-inside: avoid !important;
+  break-inside: avoid !important;
+}
+
+
+table tr {
+  border: 2px solid #000000;
+}
+
+table td,
+table th {
+  padding: 12px;
+  border: 2px solid #000000;
+  text-align: left;
+  vertical-align: middle;
+}
+
+
+/* Ensure all table borders are visible */
+table tbody tr td,
+table thead tr th,
+table tfoot tr td {
+  border: 2px solid #000000 !important;
+}
+
+table th {
+  background-color: #f8f9fa;
+  font-weight: 600;
+  color: #333;
+}
+
+/* Headers */
+h1, h2, h3, h4 {
+  color: #024606;
+  margin: 15px 5px;
+  font-weight: 600;
+  display: block;
+  visibility: visible;
+ text-decoration: none;
+  
+}
+
+h1 {
+  font-size: 28px;
+  text-align: center;
+  margin-bottom: 20px;
+  text-decoration: none;
+}
+
+h2 {
+  font-size: 22px;
+  margin-top: 20px;
+  text-decoration: none;
+}
+
+name {
+  font-size: 22px;
+  margin: 0;
+  color: #024606;
+  font-weight: bold;
+  display: block !important;
+  visibility: visible !important;
+  text-decoration: none;
+
+}
+
+h4 {
+  font-size: 16px;
+  margin: 10px 0;
+  font-weight: 600;
+  
+ 
+}
+
+/* Labels */
+label, lable, [for], [htmlFor] {
+  font-weight: 530 !important;
+  color: #000000 !important;
+  display: block;
+  width: 100%;
+  margin-bottom: 5px;
+  visibility: visible !important;
+  font-size: 20px !important;
+  padding: 8px 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif !important;
+  text-decoration: none !important;
+}
+
+/* Ensure all label elements are styled consistently */
+th label, td label, th lable, td lable {
+  font-weight: 500 !important;
+  color: #000000 !important;
+  font-size: 14px !important;
+  font-family: Arial, sans-serif !important;
+  text-decoration: none !important;
+}
+
+/* Input Fields */
+input[type="text"],
+input[type="date"],
+input[type="number"],
+input[type="file"],
+textarea,
+select,
+option {
+  width: 100%;
+  padding: 8px 12px;
+  border: none;
+  border-radius: 0;
+  font-size: 20px;
+  font-weight: 530;
+  font-family: Arial, sans-serif;
+  color: #000000;
+  transition: none;
+  box-sizing: border-box;
+  min-height: 38px;
+  height: auto !important;
+  background-color: transparent;
+  text-decoration: none !important;
+  pointer-events: auto !important;
+  cursor: text !important;
+  white-space: normal !important;
+  word-wrap: break-word !important;
+  overflow-wrap: break-word !important;
+  overflow: visible !important;
+  line-height: 1.5 !important;
+}
+
+/* Remove underlines from all input elements */
+input {
+  text-decoration: none !important;
+  pointer-events: auto !important;
+  cursor: text !important;
+}
+
+input:focus {
+  text-decoration: none !important;
+  outline: none;
+  border: none;
+}
+
+/* Datalist styling */
+datalist {
+  width: 100%;
+  font-size: 14px;
+  border: none;
+  font-family: Arial, sans-serif;
+}
+
+datalist option {
+  padding: 8px 12px;
+  font-size: 14px;
+  color: #000000;
+  border-bottom: 1px solid #000000;
+  background-color: #ffffff;
+  font-family: Arial, sans-serif;
+}
+
+/* Select dropdown options */
+select option {
+  padding: 8px 12px;
+  font-size: 14px;
+  color: #000000;
+  background-color: #ffffff;
+  border: 2px solid #000000;
+  font-family: Arial, sans-serif;
+}
+
+input[type="text"]:focus,
+input[type="date"]:focus,
+input[type="number"]:focus,
+input[type="file"]:focus,
+textarea:focus,
+select:focus {
+  outline: none;
+  border: none;
+  box-shadow: none;
+}
+
+input[type="text"]::placeholder,
+textarea::placeholder {
+  color: #66666656;
+  font-style: normal;
+  font-family: Arial, sans-serif;
+}
+
+.input {
+  width: 100%;
+  padding: 8px 12px;
+  border: none;
+  border-radius: 0;
+  font-size: 14px;
+  font-family: Arial, sans-serif;
+  color: #000000;
+  min-height: 38px;
+  height: auto !important;
+  box-sizing: border-box;
+  background-color: transparent;
+  white-space: normal !important;
+  word-wrap: break-word !important;
+  overflow-wrap: break-word !important;
+  overflow: visible !important;
+  line-height: 1.5 !important;
+}
+
+.input:focus {
+  border: none;
+  outline: none;
+  box-shadow: none;
+}
+
+/* Table cell labels and inputs alignment */
+table td label,
+table th label,
+table td lable,
+table th lable {
+  display: block;
+  width: 100%;
+  font-size: 14px !important;
+  font-family: Arial, sans-serif !important;
+  color: #000000;
+  padding: 4px 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-weight: 500 !important;
+  text-decoration: none !important;
+}
+
+table td input,
+table th input,
+table td select,
+table th select,
+table td textarea,
+table th textarea,
+table td option,
+table th option {
+  width: 100%;
+  font-size: 20px;
+  font-family: Arial, sans-serif;
+  color: #000000;
+  padding: 8px 12px;
+  min-height: 38px;
+  height: auto !important;
+  border: none;
+  border-radius: 0;
+  background-color: transparent;
+  box-sizing: border-box;
+  white-space: normal !important;
+  word-wrap: break-word !important;
+  overflow-wrap: break-word !important;
+  overflow: visible !important;
+  line-height: 1.5 !important;
+}
+
+/* Buttons */
+button {
+  padding: 12px 24px;
+  margin: 10px 5px;
+  border: 2px solid #000000;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+button:hover {
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+  transform: translateY(-2px);
+}
+
+button:active {
+  transform: translateY(0);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+}
+
+button[type="submit"] {
+  background-color: #007bff;
+  color: white;
+}
+
+button[type="submit"]:hover {
+  background-color: #0056b3;
+}
+
+button[type="reset"] {
+  background-color: #dc3545;
+  color: white;
+}
+
+button[type="reset"]:hover {
+  background-color: #c82333;
+}
+
+button[type="button"] {
+  background-color: #6c757d;
+  color: white;
+}
+
+button[type="button"]:hover {
+  background-color: #5a6268;
+}
+
+/* Section Headers in Tables */
+tr td h3,
+tr th h3 {
+  margin: 0;
+  padding: 0;
+  color: #024606;
+  font-size: 18px;
+  font-weight: bold;
+  text-align: left;
+  display: block !important;
+  visibility: visible !important;
+  text-decoration: none;
+}
+
+/* Document Section Headers */
+tr td h3:first-child,
+tr th h3:first-child {
+  color: #024606;
+  font-weight: bold;
+  display: block !important;
+  visibility: visible !important;
+  text-decoration: none;
+}
+
+/* Specific styling for Documents Name and Document Value headers */
+table tr td h3,
+table tr th h3 {
+  color: #024606;
+  font-weight: bold;
+  padding: 0;
+  margin: 0;
+  display: block !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+  text-decoration: none;
+}
+
+/* Form Sections */
+.formSection {
+  margin: 30px 0;
+  padding: 20px;
+  border: 2px solid #000000;
+  border-radius: 8px;
+  background-color: #ffffff;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+/* Photo Upload Section */
+.photoSection {
+  margin: 20px 0;
+  padding: 15px;
+  border: 2px dashed #000000;
+  border-radius: 8px;
+  text-align: center;
+  background-color: #f8f9fa;
+}
+
+.photoSection input[type="file"] {
+  margin: 10px 0;
+  border: 2px solid #000000;
+  padding: 8px;
+  border-radius: 4px;
+}
+
+/* Signature Section */
+.signatureSection {
+  margin-top: 40px;
+  padding: 20px;
+  border: 2px solid #000000;
+  border-radius: 8px;
+  background-color: #f8f9fa;
+}
+
+.signatureBox {
+  display: inline-block;
+  width: 200px;
+  height: 80px;
+  border-bottom: 2px solid #000000;
+  margin: 20px;
+}
+
+/* Delete Photo Button - Hidden in PDF */
+.deletePhotoButton {
+  margin-top: 10px;
+  background-color: #dc3545;
+  color: white;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+/* Print Styles - Enhanced for proper page breaks */
+@media print {
+  .container {
+    max-width: 100%;
+    padding: 10px;
+  }
+  
+  button,
+  .deletePhotoButton {
+    display: none !important;
+  }
+  
+  input,
+  textarea,
+  select {
+    border: 2px solid #000;
+  }
+  
+  table {
+    border: 2px solid #000;
+    page-break-inside: avoid !important;
+    break-inside: avoid !important;
+  }
+  
+  table td,
+  table th {
+    border: 1px solid #000;
+    page-break-inside: avoid !important;
+    break-inside: avoid !important;
+  }
+  
+  /* Prevent rows from breaking across pages */
+  table tr {
+    page-break-inside: avoid !important;
+    break-inside: avoid !important;
+  }
+  
+  /* Keep table headers with content */
+  table thead {
+    display: table-header-group !important;
+  }
+  
+  /* Prevent caption from breaking */
+  caption {
+    page-break-inside: avoid !important;
+    break-inside: avoid !important;
+    page-break-after: avoid !important;
+    break-after: avoid !important;
+  }
+  
+  /* Prevent headings from being orphaned */
+  h1, h2, h3, h4, h5, h6 {
+    page-break-after: avoid !important;
+    break-after: avoid !important;
+    page-break-inside: avoid !important;
+    break-inside: avoid !important;
+  }
+  
+  /* Keep images with their captions */
+  img {
+    page-break-inside: avoid !important;
+    break-inside: avoid !important;
+  }
+  
+  /* Prevent form sections from breaking */
+  .formSection {
+    page-break-inside: avoid !important;
+    break-inside: avoid !important;
+  }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .container {
+    padding: 10px;
+  }
+  
+  table {
+    font-size: 12px;
+  }
+  
+  table td,
+  table th {
+    padding: 8px;
+  }
+  
+  h1 {
+    font-size: 22px;
+  }
+  
+  h2 {
+    font-size: 18px;
+  }
+  
+  h3 {
+    font-size: 16px;
+  }
+}
+/* Table ID Specific Margins and Page Break Controls */
+
+
+/* Add spacing between tables for better PDF layout */
+
+
+/* CRITICAL: Prevent table rows from breaking across pages */
+table tr {
+  page-break-inside: avoid !important;
+  break-inside: avoid-page !important;
+  page-break-after: auto !important;
+  break-after: auto !important;
+  display: table-row !important;
+}
+
+/* Prevent table cells from breaking */
+table td,
+table th {
+  page-break-inside: avoid !important;
+  break-inside: avoid !important;
+  vertical-align: top !important;
+}
+
+/* Keep table headers with their content */
+table thead {
+  display: table-header-group !important;
+  page-break-after: avoid !important;
+  break-after: avoid !important;
+}
+
+/* Keep table body together when possible */
+table tbody {
+  page-break-inside: auto !important;
+  break-inside: auto !important;
+  display: table-row-group !important;
+}
+
+/* Prevent orphaned rows at page breaks */
+table tbody tr:first-child {
+  page-break-before: avoid !important;
+  break-before: avoid !important;
+}
+
+table tbody tr:last-child {
+  page-break-after: auto !important;
+  break-after: auto !important;
+}
+
+/* Ensure row content stays together */
+table tbody tr td,
+table tbody tr th {
+  page-break-before: avoid !important;
+  page-break-after: avoid !important;
+  break-before: avoid !important;
+  break-after: avoid !important;
+}
+
+/* Special handling for disclaimer row - ensure it shifts to next page if cut */
+tr:has(td name:contains("Disclaimer")),
+tr:has(td > name) {
+  page-break-inside: avoid !important;
+  break-inside: avoid !important;
+  page-break-before: auto !important;
+  break-before: auto !important;
+}
+
+/* Ensure long content rows (like disclaimer) don't break */
+tr td[colspan="5"],
+tr td[colspan="6"] {
+  page-break-inside: avoid !important;
+  break-inside: avoid !important;
+}
+
+/* Specific disclaimer row protection */
+tr td name {
+  page-break-after: avoid !important;
+  break-after: avoid !important;
+}
+/* PDF Quality Improvements */
+.pdfContainer {
+  -webkit-print-color-adjust: exact !important;
+  print-color-adjust: exact !important;
+}
+
+/* Ensure high-quality text rendering for PDF */
+* {
+  -webkit-font-smoothing: antialiased !important;
+  -moz-osx-font-smoothing: grayscale !important;
+  text-rendering: optimizeLegibility !important;
+  font-smooth: always !important;
+}
+
+/* Improve image quality in PDF */
+img {
+  image-rendering: -webkit-optimize-contrast !important;
+  image-rendering: crisp-edges !important;
+  -ms-interpolation-mode: nearest-neighbor !important;
+}
+
+/* Ensure borders are crisp in PDF */
+table, td, th, tr {
+  border-collapse: collapse !important;
+  -webkit-print-color-adjust: exact !important;
+  print-color-adjust: exact !important;
+}
+
+/* Prevent text from being blurry in PDF */
+p, span, div, label, input, textarea, select {
+  -webkit-font-smoothing: antialiased !important;
+  -moz-osx-font-smoothing: grayscale !important;
+  text-rendering: optimizeLegibility !important;
+}
+
+/* Remove borders for rows with no-border class */
+table tr.noBorder {
+  border: none !important;
+  border-top: none !important;
+  border-bottom: none !important;
+  border-left: none !important;
+  border-right: none !important;
+}
+
+table tr.noBorder td,
+table tr.noBorder th {
+  border: none !important;
+  border-top: none !important;
+  border-bottom: none !important;
+  border-left: none !important;
+  border-right: none !important;
+}
+
+table tbody tr.noBorder td,
+table tbody tr.noBorder th {
+  border: none !important;
+  border-top: none !important;
+  border-bottom: none !important;
+  border-left: none !important;
+  border-right: none !important;
+}
+
+/* Ensure no-border rows have no borders in print mode */
+@media print {
+  table tr.noBorder {
+    border: none !important;
+    border-top: none !important;
+    border-bottom: none !important;
+    border-left: none !important;
+    border-right: none !important;
+  }
+  
+  table tr.noBorder td,
+  table tr.noBorder th {
+    border: none !important;
+    border-top: none !important;
+    border-bottom: none !important;
+    border-left: none !important;
+    border-right: none !important;
+  }
+  
+  table tbody tr.noBorder td,
+  table tbody tr.noBorder th {
+    border: none !important;
+    border-top: none !important;
+    border-bottom: none !important;
+    border-left: none !important;
+    border-right: none !important;
+  }
+}

@@ -36,6 +36,13 @@ export default function Bankname() {
         <li className={styles.bankname}><Link to="/CapitalIndia">CAPITAL INDIA</Link></li>
         <li className={styles.bankname}><Link to="/SvatantraHousingFinanceCorporation">SVATANTRA HOUSING FINANCE CORPORATION</Link></li>
         <li className={styles.bankname}><Link to="/CreditSaisitionIndia">CREDIT SAISON INDIA</Link></li>
+        <li className={styles.bankname}><Link to="/IflFinance">IFL FINANCE</Link></li>
+        <li className={styles.bankname}><Link to="/LaxmiIndiaFinance">LAXMI INDIA FINANCE</Link></li>
+        <li className={styles.bankname}><Link to="/PeopleHomeFinance">PEOPLE HOME FINANCE</Link></li>
+        <li className={styles.bankname}><Link to="/SitaraHousingFinance">SITARA HOUSING FINANCE</Link></li>
+        <li className={styles.bankname}><Link to="/Smfg">SMFG</Link></li>
+        <li className={styles.bankname}><Link to="/UnnatiFinserv">UNNATI FINSERV</Link></li>
+        <li className={styles.bankname}><Link to="/WesternCapital">WESTERN CAPITAL</Link></li>
       </ul>
     </div>
   )

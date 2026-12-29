@@ -819,6 +819,20 @@ export default function Ausmallfinanceform() {
         reportRoute = '/SvatantraHousingFinanceCorporation-report';
       } else if (currentPath.includes('CreditSaisitionIndia')) {
         reportRoute = '/CreditSaisitionIndia-report';
+      } else if (currentPath.includes('IflFinance')) {
+        reportRoute = '/IflFinance-report';
+      } else if (currentPath.includes('LaxmiIndiaFinance')) {
+        reportRoute = '/LaxmiIndiaFinance-report';
+      } else if (currentPath.includes('PeopleHomeFinance')) {
+        reportRoute = '/PeopleHomeFinance-report';
+      } else if (currentPath.includes('SitaraHousingFinance')) {
+        reportRoute = '/SitaraHousingFinance-report';
+      } else if (currentPath.includes('Smfg')) {
+        reportRoute = '/Smfg-report';
+      } else if (currentPath.includes('UnnatiFinserv')) {
+        reportRoute = '/UnnatiFinserv-report';
+      } else if (currentPath.includes('WesternCapital')) {
+        reportRoute = '/WesternCapital-report';
       } else if (currentPath.includes('Jana')) {
         reportRoute = '/Jana-report';
       } else if (currentPath.includes('ausmallfinance')) {

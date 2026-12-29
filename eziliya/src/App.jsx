@@ -43,11 +43,28 @@ import UgroCapitalFinalReport from './pages/ugrow capital/UgroCapitalFinalReport
 import YesBankFinalReport from './pages/yes bank/YesBankFinalReport.jsx'
 import GodrejcapitalFinalReport from './pages/godrej capital/GodrejcapitalFinalReport.jsx'
 import CholamandalamFinalReport from './pages/cholamandalam/CholamandalamFinalReport.jsx'
+import Cholamandalamform from './pages/cholamandalam/Cholamandalamform.jsx'
 import AusmallfinanceFinalReport from './pages/au small finance/AusmallfinanceFinalReport.jsx'
 
 import CapitalIndiaFinalReport from './pages/capital india/CapitalIndiaFinalReport.jsx'
 
 import CreditSaisionIndiaFinalReport from './pages/credit saision india/CreditSaisionIndiaFinalReport.jsx'
+
+import IFLFinanceFinalReport from './pages/IFL Finance/IFLFinanceFinalReport.jsx'
+import LaxmiIndiaFinanceFinalReport from './pages/laxmi india finance/LaxmiIndiaFinanceFinalReport.jsx'
+import PeopleHomefinanceReport from './pages/People Home finance/PeopleHomefinanceRepor.jsx'
+import SitaaraHousingFinanceFinalReport from './pages/sitaara housing finance/SitaaraHousingFinanceFinalReport.jsx'
+import SitaraHousingFinanceForm from './pages/sitaara housing finance/SitaraHousingFinanceForm.jsx'
+import SMFGIndiaCreditFinalReport from './pages/SMFG/SMFGIndiaCreditFinalReport.jsx'
+import UnnattiFInservFinalReport from './pages/unnatti finserv/UnnattiFInservFinalReport.jsx'
+import WesternCapitalFinalReport from './pages/Western Capital/WesternCapital.jsx'
+import WesternCapitalform from './pages/Western Capital/WesternCapitalform.jsx'
+import UnnattifinservForm from './pages/unnatti finserv/UnnattifinservForm.jsx'
+import IflFinanceForm from './pages/IFL Finance/IflFinanceForm.jsx'
+import LandTFinanceForm from './pages/l&t/LandTFinanceForm.jsx'
+import SMFGForm from './pages/SMFG/SMFGForm.jsx'
+import PeopleHomeFinanceForm from './pages/People Home finance/peoplehomefinanceform.jsx'
+import LaxmiIndiaFinanceForm from './pages/laxmi india finance/laxmiindiaFinanceform.jsx'
 
 export default function App() {
   return (
@@ -88,13 +105,13 @@ export default function App() {
         {/* Bank Final Reports (banks without forms) */}
         <Route path="/Jana" element={<Ausmallfinanceform />} />
         <Route path="/Jana-report" element={<JanaFinalReport />} />
-         <Route path="/Cholamandalam" element={<Ausmallfinanceform />} />
+         <Route path="/Cholamandalam" element={<Cholamandalamform />} />
         <Route path="/Cholamandalam-report" element={<CholamandalamFinalReport />} />
         <Route path="/Sundaram" element={<Ausmallfinanceform />} />
         <Route path="/Sundaram-report" element={<SundaramFinalReport />} />
         <Route path="/Godrejcapital" element={<Ausmallfinanceform />} />
         <Route path="/Godrejcapital-report" element={<GodrejcapitalFinalReport />} />
-        <Route path="/LandTfinance" element={<Ausmallfinanceform />} />
+        <Route path="/LandTfinance" element={<LandTFinanceForm />} />
         <Route path="/LandTfinance-report" element={<LandTFinanceFinalReport />} />
         <Route path="/ausmallfinanceform" element={<Ausmallfinanceform />} />
         <Route path="/ausmallfinance-report" element={<AusmallfinanceFinalReport />} />
@@ -121,6 +138,21 @@ export default function App() {
 
         <Route path="/CreditSaisitionIndia" element={<Ausmallfinanceform />} />
         <Route path="/CreditSaisitionIndia-report" element={<CreditSaisionIndiaFinalReport />} />
+
+        <Route path="/IflFinance" element={<IflFinanceForm />} />
+        <Route path="/IflFinance-report" element={<IFLFinanceFinalReport />} />
+        <Route path="/LaxmiIndiaFinance" element={<LaxmiIndiaFinanceForm />} />
+        <Route path="/LaxmiIndiaFinance-report" element={<LaxmiIndiaFinanceFinalReport />} />
+        <Route path="/PeopleHomeFinance" element={<PeopleHomeFinanceForm />} />
+        <Route path="/PeopleHomeFinance-report" element={<PeopleHomefinanceReport />} />
+        <Route path="/SitaraHousingFinance" element={<SitaraHousingFinanceForm />} />
+        <Route path="/SitaraHousingFinance-report" element={<SitaaraHousingFinanceFinalReport />} />
+        <Route path="/Smfg" element={<SMFGForm />} />
+        <Route path="/Smfg-report" element={<SMFGIndiaCreditFinalReport />} />
+        <Route path="/UnnatiFinserv" element={<UnnattifinservForm />} />
+        <Route path="/UnnatiFinserv-report" element={<UnnattiFInservFinalReport />} />
+        <Route path="/WesternCapital" element={<WesternCapitalform />} />
+        <Route path="/WesternCapital-report" element={<WesternCapitalFinalReport />} />
       </Routes>
     </div>
   )
